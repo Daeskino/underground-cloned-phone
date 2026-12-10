@@ -1,6 +1,6 @@
 # Industry Spies — Private Device Access
 
-A mobile-first horror experience. The access page leads into an iPhone-style device preview.
+A mobile-first interactive phone mystery game. The access page leads into a full-screen iPhone-inspired device experience featuring story content for the original story character Rook Vale.
 
 ## Run locally
 
@@ -14,6 +14,7 @@ Open http://localhost:3000. The access code is **0420**. No phone number is requ
 
 ## Safety and privacy
 
+- All messages, contacts, calls, and personal details shown belong to the game story.
 - This preview does not send text messages, place calls, or collect phone numbers.
 - There are no Twilio credentials or live telephony integrations.
 - The voice memo appears as an on-screen transcript; no audio call or recording is played.
@@ -21,3 +22,4 @@ Open http://localhost:3000. The access code is **0420**. No phone number is requ
 ## Render
 
 The included `render.yaml` configures a Node web service. The app listens on Render's `PORT` and exposes `/health` for health checks.
+
