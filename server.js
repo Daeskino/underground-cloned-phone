@@ -24,6 +24,10 @@ const page = String.raw`<!doctype html>
 .messages{background:linear-gradient(145deg,#58d76e,#20a94d)}.photos{background:linear-gradient(145deg,#71d9b0,#6d7fe8)}.calendar{background:linear-gradient(#fff 0 32%,#fafafa 32%);color:#d94c4c}.facetime{background:linear-gradient(145deg,#62d89e,#28a76b)}.contacts{background:linear-gradient(145deg,#ffd36c,#d98b36)}.notes{background:linear-gradient(145deg,#fff2a7,#ebcf61);color:#51451b}.voice{background:linear-gradient(145deg,#c18ac8,#76518d)}.mail{background:linear-gradient(145deg,#77c7ff,#3979dd)}
 .dock{bottom:9px;left:12px;right:12px;height:64px;border-radius:22px;background:#ffffff32;backdrop-filter:blur(18px);color:white;border:1px solid #ffffff20}
 .phone.home-screen .fine{color:#ffffffb8}
+.phone.home-screen{background:#202942}
+.phone.home-screen .screen>.muted{color:#ffffffd6}
+.phone.home-screen .restart{top:52px;right:15px;z-index:10;color:#ffffffd6;background:#0003;padding:4px 7px;border-radius:9px}
+.phone:not(.home-screen) .restart{top:5px;right:15px}
 .pentagram{position:absolute;z-index:1;width:min(76vw,300px);height:min(76vw,300px);top:48%;left:50%;transform:translate(-50%,-50%);opacity:.19;pointer-events:none}
 .screen{position:relative}
 @media(max-width:500px){.phone{border:0;border-radius:0}.phone::before{top:8px}.phone.home-screen .screen{inset:48px 0 78px}.access{padding:30px}}
