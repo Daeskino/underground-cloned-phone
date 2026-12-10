@@ -1,0 +1,9 @@
+{
+  "name": "underground-cloned-phone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fictional, mobile-first interactive horror prototype.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
