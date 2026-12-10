@@ -1,6 +1,6 @@
-# Underground Rapper's Cloned Phone
+# Industry Spies — Private Device Access
 
-A mobile-first fictional horror experience. The landing page is intentionally plain; the mystery begins inside the simulated phone.
+A mobile-first horror experience. The access page leads into an iPhone-style device preview.
 
 ## Run locally
 
@@ -10,14 +10,13 @@ Requires Node.js 18 or newer.
 npm start
 ```
 
-Open http://localhost:3000. The access code for the simulated verification screen is **0420**. No phone number is collected or transmitted.
+Open http://localhost:3000. The access code is **0420**. No phone number is requested, stored, or transmitted.
 
 ## Safety and privacy
 
-- This prototype does not send SMS messages, place calls, or collect phone numbers.
+- This preview does not send text messages, place calls, or collect phone numbers.
 - There are no Twilio credentials or live telephony integrations.
-- The verification step is simulated in the browser.
-- All characters and events are fictional.
+- The voice memo appears as an on-screen transcript; no audio call or recording is played.
 
 ## Render
 
