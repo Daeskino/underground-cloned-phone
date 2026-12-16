@@ -1,6 +1,6 @@
 # Industry Spies — Private Device Access
 
-A mobile-first interactive phone mystery game. The access page leads into a full-screen iPhone-inspired device experience featuring story content for the original story character Rook Vale.
+A mobile-first interactive phone mystery game. The access page leads into a full-screen iPhone-inspired device experience featuring the underground artist character RichGXTH. All messages, calls, contacts, and personal details are created for this game.
 
 ## Run locally
 
@@ -22,4 +22,6 @@ Open http://localhost:3000. The access code is **0420**. No phone number is requ
 ## Render
 
 The included `render.yaml` configures a Node web service. The app listens on Render's `PORT` and exposes `/health` for health checks.
+
+
 
