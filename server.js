@@ -96,12 +96,14 @@ html,body{width:100%;height:100%;height:100dvh;overflow:hidden;background:#07091
 .dock-app{width:60px;height:60px;border-radius:16px;box-shadow:0 2px 7px #0004,inset 0 1px 1px #ffffff55}
 .home-indicator{position:absolute;z-index:15;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);width:108px;height:4px;border-radius:4px;background:#fff;box-shadow:0 1px 3px #0007;pointer-events:none}
 .phone:not(.home-screen) .dock{display:none}
-.phone:not(.home-screen) .phone-head{height:98px;padding:52px 24px 12px;background:#f2f2f7;border:0;color:#111;font-size:13px}
+.phone:not(.home-screen) .status{color:#1c1c1e;background:#f2f2f7}
+.phone:not(.home-screen) .exit{top:55px;left:14px;width:30px;height:30px;background:#e1e1e699;border-color:#00000012;color:#19191b}
+.phone:not(.home-screen) .phone-head{height:136px;padding:88px 20px 8px 58px;background:#f2f2f7;border:0;color:#111;font-size:13px}
 .phone:not(.home-screen) .phone-head small{font-size:13px;color:#3478f6}
 .phone:not(.home-screen) .phone-head strong{font-size:22px;letter-spacing:-.035em;margin-top:2px}
 .phone:not(.home-screen) .phone-head small{display:none}
 .phone:not(.home-screen) .section-title{display:none}
-.phone:not(.home-screen) .screen{height:calc(100% - 98px);padding:10px 16px 40px;background:#f2f2f7;color:#151519}
+.phone:not(.home-screen) .screen{height:calc(100% - 136px);padding:4px 16px 40px;background:#f2f2f7;color:#151519}
 .phone:not(.home-screen) .back{color:#3478f6;font-size:17px;padding:8px 0 14px}
 .phone:not(.home-screen) .card{border:0;border-radius:14px;box-shadow:0 1px 2px #00000008}
 .phone:not(.home-screen) .item{border-color:#e4e4e9}
